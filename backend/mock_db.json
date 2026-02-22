@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "phone": "9876543210",
+      "dob": "1998-05-10",
+      "loan_accounts": [
+        {
+          "account_id": "LN001",
+          "loan_type": "Home Loan",
+          "tenure": "20 years",
+          "interest_rate": "8.5%",
+          "principal_pending": "₹25,00,000",
+          "interest_pending": "₹3,00,000",
+          "nominee": "Ravi Kumar",
+          "internal_code": "X123",
+          "audit_date": "2025-01-01"
+        }
+      ]
+    }
+  ]
+}
